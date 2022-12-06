@@ -31,7 +31,7 @@ It is implemented by calling the constructors of the Rnn1Core and Rnn2Core class
 
 4. Start data processing in RNN1
 
-	rnn1.start_process_signals()
+`	rnn1.start_process_signals()`
 
 This procedure prepares the RNN for data processing and feeds it the first element of the processed sequence.
 
