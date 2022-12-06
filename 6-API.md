@@ -67,9 +67,9 @@ For novelty, the processing mode is ''Novelty filter' and the processing paramet
 
 7. Data processing in RNN2
 
-	Performed similarly to step 5:
+Performed similarly to step 5:
 
-ok = rnn2.process_signals()
+	ok = rnn2.process_signals()
 
 8. End of processing in RNN2, continuation of processing in RNN1
 
