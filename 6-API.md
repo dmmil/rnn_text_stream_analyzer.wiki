@@ -6,12 +6,12 @@ The stages of neural network processing from start to finish are described by th
 
 Common settings describing the functioning of the library are listed in the settings_common.ini file. To load them, you need to call the CommonParams (settings_common_file_path) class constructor from the Core/Params.py module, passing the path to the settings file (settings_common_file_path) as an argument:
 
-	params = CommonParams(settings_common_file_path)
+`	params = CommonParams(settings_common_file_path)`
 
 Since work without a graphical interface does not imply a continuous mode and rendering of layers, it is necessary to set the corresponding variables to False:
 
-	self.params.continuous_mode = False
-	self.params.draw_layers = False
+`	self.params.continuous_mode = False`
+	`self.params.draw_layers = False`
 
 This can be done programmatically, as in the example above, or you can immediately set the corresponding variables to False in the settings_common.ini file.
 
