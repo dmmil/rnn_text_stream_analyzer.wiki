@@ -6,13 +6,12 @@ The stages of neural network processing from start to finish are described by th
 
 Common settings describing the functioning of the library are listed in the settings_common.ini file. To load them, you need to call the CommonParams (settings_common_file_path) class constructor from the Core/Params.py module, passing the path to the settings file (settings_common_file_path) as an argument:
 
-`	params = CommonParams(settings_common_file_path)`
+	params = CommonParams(settings_common_file_path)
 
 Since work without a graphical interface does not imply a continuous mode and rendering of layers, it is necessary to set the corresponding variables to False:
 
-`	self.params.continuous_mode = False`
-
-`	self.params.draw_layers = False`
+	self.params.continuous_mode = False
+	self.params.draw_layers = False
 
 This can be done programmatically, as in the example above, or you can immediately set the corresponding variables to False in the settings_common.ini file.
 
@@ -20,16 +19,15 @@ This can be done programmatically, as in the example above, or you can immediate
 
 By analogy with the common settings, the neural network settings are initialized by calling the constructors of the Rnn1Params and Rnn2Params classes located in the same Core/Params.py module. As arguments, they are passed the paths to the corresponding ini files, as well as the structure created at the previous stage with common settings (params):
 
-`	rnn1_params = Rnn1Params(settings_rnn1_file_path, params)`
-
-`	rnn2_params = Rnn2Params(settings_rnn2_file_path, params)`
+	rnn1_params = Rnn1Params(settings_rnn1_file_path, params)
+	rnn2_params = Rnn2Params(settings_rnn2_file_path, params)
 
 3. RNNs initialization
 
 It is implemented by calling the constructors of the Rnn1Core and Rnn2Core classes located in the Core/Rnn1Core.py and Core/Rnn2Core.py modules, respectively. The common settings (params) and the settings of the neural networks themselves (rnn1_params/rnn2_params) are passed as arguments:
 
-`	rnn1 = Rnn1Core(params, rnn1_params)`
-`	rnn2 = Rnn2Core(params, rnn2_params)`
+	rnn1 = Rnn1Core(params, rnn1_params)
+	rnn2 = Rnn2Core(params, rnn2_params)
 
 4. Start data processing in RNN1
 
